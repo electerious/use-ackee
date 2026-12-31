@@ -8,9 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- Updated `ackee-tracker`
 - Test on Node.js 24.x and 26.x
-- Updated the CI workflow to actions/checkout 7.0.1 and actions/setup-node 7.2.0
-- Updated ESLint to 10.17.0, Prettier to 3.10.3, the shared ESLint configuration to 7.0.0, and the shared Prettier configuration to 6.0.0
+- Updated the CI workflow to `actions/checkout` and `actions/setup-node`
+- Updated `eslint`, `prettier`, `@electerious/eslint-config`, and `@electerious/prettier-config`
 
 ## [4.0.0] - 2026-10-08
 
@@ -61,7 +62,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
-- Updated [ackee-tracker](https://github.com/electerious/ackee-tracker) to support Ackee v2
+- Updated [`ackee-tracker`](https://github.com/electerious/ackee-tracker) to support Ackee v2
 - Dropped support for older Ackee versions (< 2.0)
 
 ## [0.3.0] - 2020-05-26
