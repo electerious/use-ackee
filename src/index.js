@@ -9,16 +9,17 @@ const isBrowser = typeof window !== 'undefined'
  * Use Ackee in React. Creates an instance once and a new record every time the pathname changes. Safely no-ops during
  * server-side rendering.
  *
- * @param {string | null} pathname - Current path.
- * @param {object} environment - Object containing the URL of the Ackee server and the domain id.
- * @param {object} [options] - Ackee options.
+ * @param {string | null | undefined} pathname - Current path.
+ * @param {import('./index.js').AckeeEnvironment} environment - Ackee server and domain ID.
+ * @param {import('./index.js').TrackerOptions} [options] - Ackee options.
  */
 const useAckee = function (pathname, environment, options = {}) {
+  const { detailed, ignoreLocalhost, ignoreOwnVisits } = options
   const instance = useMemo(() => {
     if (!isBrowser) return
 
-    return ackeeTracker.create(environment.server, options)
-  }, [environment.server, options.detailed, options.ignoreLocalhost, options.ignoreOwnVisits])
+    return ackeeTracker.create(environment.server, { detailed, ignoreLocalhost, ignoreOwnVisits })
+  }, [environment.server, detailed, ignoreLocalhost, ignoreOwnVisits])
 
   useEffect(() => {
     if (instance == null) {
@@ -33,14 +34,14 @@ const useAckee = function (pathname, environment, options = {}) {
       return
     }
 
-    const attributes = ackeeTracker.attributes(options.detailed)
+    const attributes = ackeeTracker.attributes(detailed)
     const url = new URL(pathname, location)
 
     return instance.record(environment.domainId, {
       ...attributes,
       siteLocation: url.href,
     }).stop
-  }, [instance, pathname, environment.domainId])
+  }, [instance, pathname, environment.domainId, detailed])
 }
 
 export { useAckee }

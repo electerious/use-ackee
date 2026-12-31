@@ -1,18 +1,16 @@
+import type { TrackerOptions } from 'ackee-tracker'
+
 export interface AckeeEnvironment {
   server: string
   domainId: string
 }
 
-export interface AckeeOptions {
-  detailed?: boolean
-  ignoreLocalhost?: boolean
-  ignoreOwnVisits?: boolean
-}
+export type { TrackerOptions }
 
 export declare function useAckee(
   pathname: string | null | undefined,
   environment: AckeeEnvironment,
-  options?: AckeeOptions,
+  options?: TrackerOptions,
 ): void
 
 export default useAckee
