@@ -6,13 +6,12 @@ const ackeeTracker = require('ackee-tracker')
 const isBrowser = typeof window !== 'undefined'
 
 /**
- * Use Ackee in React.
- * Creates an instance once and a new record every time the pathname changes.
- * Safely no-ops during server-side rendering.
+ * Use Ackee in React. Creates an instance once and a new record every time the pathname changes. Safely no-ops during
+ * server-side rendering.
  *
- * @param {?string} pathname - Current path.
+ * @param {string | null} pathname - Current path.
  * @param {object} environment - Object containing the URL of the Ackee server and the domain id.
- * @param {?object} options - Ackee options.
+ * @param {object | null} options - Ackee options.
  */
 const useAckee = function (pathname, environment, options = {}) {
   const instance = useMemo(() => {
