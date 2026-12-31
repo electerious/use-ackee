@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- Publish the hook as an ES module with default and named exports. CommonJS consumers must access the `default` or `useAckee` export
 - Updated `ackee-tracker`
 - Test on Node.js 24.x and 26.x
 - Updated the CI workflow to `actions/checkout` and `actions/setup-node`
