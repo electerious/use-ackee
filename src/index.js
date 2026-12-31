@@ -11,7 +11,7 @@ const isBrowser = typeof window !== 'undefined'
  *
  * @param {string | null} pathname - Current path.
  * @param {object} environment - Object containing the URL of the Ackee server and the domain id.
- * @param {object | null} options - Ackee options.
+ * @param {object} [options] - Ackee options.
  */
 const useAckee = function (pathname, environment, options = {}) {
   const instance = useMemo(() => {

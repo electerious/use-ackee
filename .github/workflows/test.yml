@@ -31,3 +31,21 @@ jobs:
       - run: npm ci
 
       - run: npm test
+
+  react-18:
+    name: React 18 compatibility
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24.15.0
+
+      - run: npm ci
+
+      - run: npm install --no-save --package-lock=false react@18.0.0 react-dom@18.0.0
+
+      - run: npm test

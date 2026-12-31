@@ -6,10 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [5.0.0] - 2026-12-31
+
+### Added
+
+- TypeScript declarations for the hook and its options
+
 ### Changed
 
+- Require React 18 or 19
 - Publish the hook as an ES module with default and named exports. CommonJS consumers must access the `default` or `useAckee` export
-- Updated `ackee-tracker`
+- Updated `ackee-tracker` to 6.1.0
 - Test on Node.js 24.x and 26.x
 - Updated the CI workflow to `actions/checkout` and `actions/setup-node`
 - Updated `eslint`, `prettier`, `@electerious/eslint-config`, and `@electerious/prettier-config`

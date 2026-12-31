@@ -6,7 +6,7 @@ Use [Ackee](https://github.com/electerious/Ackee) in React.
 
 ## Install
 
-Requires Node.js 24.15.0 or newer.
+Requires Node.js 24.15.0 or newer and React 18 or 19.
 
 ```
 npm install use-ackee
@@ -54,5 +54,5 @@ This hook is a no-op on the server for safe usage during server-side rendering.
 ### Parameters
 
 - `pathname` `{?String}` Current path.
-- `environment` `{Object}` An object that contains details about your [Ackee](https://github.com/electerious/Ackee) installation. The `server` property must not end with a slash.
-- `options` `{?Object}` An object of [Ackee options](https://github.com/electerious/ackee-tracker#options).
+- `environment` `{Object}` An object that contains details about your [Ackee](https://github.com/electerious/Ackee) installation. Provide the server URL with or without a trailing slash.
+- `options` `{Object}` Optional [Ackee options](https://github.com/electerious/ackee-tracker#options).

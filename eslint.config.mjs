@@ -12,4 +12,10 @@ export default defineConfig([
       },
     },
   },
+  {
+    files: ['test/browser.js'],
+    rules: {
+      'import-x/dynamic-import-chunkname': 'off',
+    },
+  },
 ])
