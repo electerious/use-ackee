@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+- Updated React and React DOM to 19.3.1 and the shared ESLint configuration to 7.0.1
+
 ## [5.0.0] - 2026-12-31
 
 ### Added
